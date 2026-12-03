@@ -2,9 +2,9 @@
 
 # Hi, I'm Aliu Tijani 👋
 
-### Cloud focused software engineer, building serverless products end to end
+### Cloud-focused software engineer, building serverless products end to end
 
-I design and ship serverless systems on AWS and full stack products spanning fintech, civic infrastructure, and event technology. Based in Ghana 🇬🇭
+I design and ship serverless systems on AWS, full-stack products, and security experiments. My work spans fintech, civic infrastructure, and event technology. Based in Ghana 🇬🇭
 
 [![Email](https://img.shields.io/badge/Email-aliutijani21%40gmail.com-004c22?style=flat-square&logo=gmail&logoColor=white)](mailto:aliutijani21@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aliutijani-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aliutijani)
@@ -18,9 +18,17 @@ I design and ship serverless systems on AWS and full stack products spanning fin
 
 ### About
 
-I build cloud native products end to end. On the backend that means serverless architectures on AWS: Lambda, DynamoDB, API Gateway, Cognito, and Step Functions, provisioned with Terraform. On the frontend, I work with Next.js, React, and TypeScript. I also spend time in offensive and cloud security, covering network reconnaissance, vulnerability scanning, pentesting fundamentals, and trust boundaries in AI-assisted systems.
+I build cloud-native products end to end. On the backend that means serverless architectures on AWS: Lambda, DynamoDB, API Gateway, Cognito, and Step Functions, provisioned with Terraform. On the frontend, I work with Next.js, React, and TypeScript. I also spend time in offensive and cloud security, covering network reconnaissance, vulnerability scanning, pentesting fundamentals, and trust boundaries in AI-assisted systems.
 
-I'm a participant in the IEEE Computer Society 2026 Global Student Challenge and an alum of the Azubi Africa cloud engineering program, currently based in Ghana.
+I'm a participant in the IEEE Computer Society 2026 Global Student Challenge and an alumnus of the Azubi Africa cloud engineering program.
+
+<hr>
+
+### Now
+
+- Building a Raspberry Pi 5 testbed for measuring trust boundaries in AI-assisted systems.
+- Exploring how serverless systems behave under real operational constraints, not just in demos.
+- Documenting the evidence, including what does not work yet.
 
 <hr>
 
@@ -56,21 +64,23 @@ I'm a participant in the IEEE Computer Society 2026 Global Student Challenge and
 
 ### Featured Projects
 
-**[visual-trust-boundary](https://github.com/Aliu2211/visual-trust-boundary)**
-Lab testbed on a Raspberry Pi 5 that traces crafted machine-readable codes through rule-based, analytics and edge VLM tiers, with decode-time defenses applied and measured on-device. Vulnerable by design; built for controlled lab use.
-`Python` `Docker` `Security research` `Experiment harness`
-
 **[SafeRoute](https://github.com/Aliu2211/saferoute)**
-Real time road safety incident reporting and dispatch platform built for the Ghana Highway Authority. Serverless AWS backend (Lambda, DynamoDB, API Gateway, Step Functions, Location Service) with a Next.js operator dashboard, Terraform IaC, and GitHub Actions CI/CD authenticated via OIDC.
-`AWS Lambda` `DynamoDB` `Step Functions` `Next.js` `Terraform` `GitHub Actions`
+Real-time road safety incident reporting and emergency dispatch platform for a simulated Ghana Highway Authority client. Citizens report incidents, operators assign and track response units, and unacknowledged incidents escalate by SMS after 10 minutes. AWS Lambda, DynamoDB, API Gateway, Step Functions and Location Service; Next.js dashboard; Terraform; OIDC-based GitHub Actions CI/CD.
+`AWS` `Lambda` `DynamoDB` `Step Functions` `Next.js` `Terraform`
+
+**[visual-trust-boundary](https://github.com/Aliu2211/visual-trust-boundary)**
+Lab testbed on a Raspberry Pi 5 tracing crafted QR and barcode payloads through a rule-based access node, an analytics backend and an edge vision-language model, measuring what crosses the trust boundary with decode-time defenses off and on. Early-stage and vulnerable by design.
+`Python` `Docker` `Raspberry Pi` `Security research`
 
 **[PayTrack Africa](https://github.com/Aliu2211/paytrack-africa)**
-Multitenant serverless invoicing SaaS for Ghanaian SMEs, with AI collections messaging powered by Gemini.
-`AWS Lambda` `DynamoDB` `Cognito` `Terraform` `Gemini API`
+Multi-tenant invoicing and payment-tracking SaaS for Ghanaian SMEs, built for a simulated accounting-firm client. Includes Gemini-powered collections messages, PDF invoices, a Cognito-authenticated Next.js dashboard, and DynamoDB Streams analytics.
+`AWS Lambda` `DynamoDB` `Cognito` `Next.js` `Terraform` `Gemini API`
 
 **[event-cloud](https://github.com/Aliu2211/event-cloud)**
-Serverless REST API on AWS that replaces Microsoft Forms and Excel for event registration, built for the getINNOtized × Azubi Africa capstone.
-`AWS Lambda` `API Gateway` `DynamoDB` `S3` `Cognito` `Terraform`
+Serverless event registration and ticketing API that replaces Microsoft Forms and Excel, built for the getINNOtized × Azubi Africa capstone. API Gateway fronts 16 least-privilege Lambda functions with Cognito auth, DynamoDB, S3, SNS and Terraform.
+`AWS Lambda` `API Gateway` `DynamoDB` `Cognito` `Terraform`
+
+More labs and experiments in [my repositories](https://github.com/Aliu2211?tab=repositories).
 
 <hr>
 
