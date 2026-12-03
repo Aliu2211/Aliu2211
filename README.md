@@ -9,6 +9,7 @@ I design and ship serverless systems on AWS and full stack products spanning fin
 [![Email](https://img.shields.io/badge/Email-aliutijani21%40gmail.com-004c22?style=flat-square&logo=gmail&logoColor=white)](mailto:aliutijani21@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aliutijani-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aliutijani)
 [![X](https://img.shields.io/badge/X-%40AliuTijani21-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/AliuTijani21)
+[![Website](https://img.shields.io/badge/Website-aliu.neesimera.com-004c22?style=flat-square&logo=googlechrome&logoColor=white)](https://aliu.neesimera.com)
 ![Profile views](https://komarev.com/ghpvc/?username=Aliu2211&style=flat-square&color=004c22&label=Profile+views)
 
 </div>
@@ -17,7 +18,7 @@ I design and ship serverless systems on AWS and full stack products spanning fin
 
 ### About
 
-I build cloud native products end to end. On the backend that means serverless architectures on AWS: Lambda, DynamoDB, API Gateway, Cognito, and Step Functions, provisioned with Terraform. On the frontend, I work with Next.js, React, and TypeScript. I also spend time in offensive and cloud security, covering network reconnaissance, vulnerability scanning, and pentesting fundamentals.
+I build cloud native products end to end. On the backend that means serverless architectures on AWS: Lambda, DynamoDB, API Gateway, Cognito, and Step Functions, provisioned with Terraform. On the frontend, I work with Next.js, React, and TypeScript. I also spend time in offensive and cloud security, covering network reconnaissance, vulnerability scanning, pentesting fundamentals, and trust boundaries in AI-assisted systems.
 
 I'm a participant in the IEEE Computer Society 2026 Global Student Challenge and an alum of the Azubi Africa cloud engineering program, currently based in Ghana.
 
@@ -55,6 +56,10 @@ I'm a participant in the IEEE Computer Society 2026 Global Student Challenge and
 
 ### Featured Projects
 
+**[visual-trust-boundary](https://github.com/Aliu2211/visual-trust-boundary)**
+Lab testbed on a Raspberry Pi 5 that traces crafted machine-readable codes through rule-based, analytics and edge VLM tiers, with decode-time defenses applied and measured on-device. Vulnerable by design; built for controlled lab use.
+`Python` `Docker` `Security research` `Experiment harness`
+
 **[SafeRoute](https://github.com/Aliu2211/saferoute)**
 Real time road safety incident reporting and dispatch platform built for the Ghana Highway Authority. Serverless AWS backend (Lambda, DynamoDB, API Gateway, Step Functions, Location Service) with a Next.js operator dashboard, Terraform IaC, and GitHub Actions CI/CD authenticated via OIDC.
 `AWS Lambda` `DynamoDB` `Step Functions` `Next.js` `Terraform` `GitHub Actions`
@@ -76,12 +81,6 @@ Serverless REST API on AWS that replaces Microsoft Forms and Excel for event reg
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Aliu2211/Aliu2211/output/github-contribution-grid-snake.svg" />
 </picture>
 
-<div align="center">
-
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Aliu2211&theme=github-compact&hide_border=true)
-
-</div>
-
 <hr>
 
 ### GitHub Stats
@@ -99,6 +98,6 @@ Serverless REST API on AWS that replaces Microsoft Forms and Excel for event reg
 
 <div align="center">
 
-📫 Reach me at **aliutijani21@gmail.com** or on [LinkedIn](https://linkedin.com/in/aliutijani)
+📫 For cloud engineering, serverless or security conversations: **[aliutijani21@gmail.com](mailto:aliutijani21@gmail.com)** · [LinkedIn](https://linkedin.com/in/aliutijani)
 
 </div>
