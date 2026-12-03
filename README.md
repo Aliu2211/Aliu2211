@@ -4,7 +4,7 @@
 
 Software engineer building serverless systems, full-stack products, and security-focused tools.
 
-[Ghana](https://github.com/Aliu2211) · [aliu.neesimera.com](https://aliu.neesimera.com) · [LinkedIn](https://linkedin.com/in/aliutijani) · [X](https://x.com/AliuTijani21) · [aliutijani21@gmail.com](mailto:aliutijani21@gmail.com)
+Ghana · [aliu.neesimera.com](https://aliu.neesimera.com) · [LinkedIn](https://linkedin.com/in/aliutijani) · [X](https://x.com/AliuTijani21) · [aliutijani21@gmail.com](mailto:aliutijani21@gmail.com)
 
 </div>
 
@@ -33,10 +33,10 @@ I build cloud-native products end to end, with most of my recent work on AWS ser
 
 ## Toolbox
 
-**Languages:** TypeScript, JavaScript, Python, Kotlin, Swift  
+**Languages:** TypeScript, JavaScript, Python, HCL, HTML  
 **Frontend:** React, Next.js, React Native  
 **Cloud & DevOps:** AWS, Terraform, Docker, GitHub Actions  
-**Data:** DynamoDB, PostgreSQL, MongoDB  
+**Data:** DynamoDB, MongoDB  
 **Security:** Nmap, Scapy, vulnerability scanning, pentest methodology
 
 ## Activity
