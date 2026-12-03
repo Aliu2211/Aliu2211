@@ -91,6 +91,12 @@ More labs and experiments in [my repositories](https://github.com/Aliu2211?tab=r
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Aliu2211/Aliu2211/output/github-contribution-grid-snake.svg" />
 </picture>
 
+<div align="center">
+
+<img alt="GitHub contribution heatmap for Aliu2211" src="https://ghchart.rshah.org/004c22/Aliu2211" />
+
+</div>
+
 <hr>
 
 ### GitHub Stats
